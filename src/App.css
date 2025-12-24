@@ -1,0 +1,108 @@
+#root {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, hsl(260, 30%, 4%) 0%, hsl(280, 25%, 6%) 50%, hsl(260, 30%, 4%) 100%);
+}
+
+/* Cyberpunk neon borders for interactive elements */
+button {
+  position: relative;
+}
+
+button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 20px hsl(300, 100%, 55% / 0.5);
+}
+
+/* Smooth transitions for all interactive elements */
+a, button, input, select, textarea {
+  transition: all 0.3s ease;
+}
+
+/* Code and pre-formatted text styling */
+code {
+  background-color: hsl(260, 20%, 12%);
+  color: hsl(180, 100%, 50%);
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  font-family: 'JetBrains Mono', monospace;
+  text-shadow: 0 0 5px hsl(180, 100%, 50% / 0.4);
+}
+
+pre {
+  background: linear-gradient(135deg, hsl(260, 20%, 8%) 0%, hsl(260, 20%, 10%) 100%);
+  border: 1px solid hsl(300, 100%, 55% / 0.2);
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  box-shadow: inset 0 0 20px rgba(300, 100%, 55%, 0.05), 0 0 20px rgba(300, 100%, 55%, 0.1);
+}
+
+/* Scrollbar styling for a cyberpunk look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(260, 20%, 8%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, hsl(300, 100%, 55%), hsl(180, 100%, 50%));
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, hsl(300, 100%, 60%), hsl(180, 100%, 55%));
+  box-shadow: 0 0 10px hsl(300, 100%, 55% / 0.5);
+}
+
+/* Selection styling */
+::selection {
+  background-color: hsl(300, 100%, 55% / 0.3);
+  color: hsl(210, 25%, 95%);
+  text-shadow: 0 0 10px hsl(300, 100%, 55% / 0.5);
+}
+
+/* Input placeholder styling */
+::placeholder {
+  color: hsl(215, 15%, 50%);
+  opacity: 0.7;
+}
+
+/* Smooth animations for page transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#root {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Enhanced visuals for focus states */
+*:focus-visible {
+  outline: 2px solid hsl(300, 100%, 55%);
+  outline-offset: 2px;
+  box-shadow: 0 0 10px hsl(300, 100%, 55% / 0.3);
+}
