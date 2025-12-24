@@ -1,4 +1,4 @@
-# Welcome to your React project
+# Welcome to our React project
 
 ## How can I edit this code?
 
